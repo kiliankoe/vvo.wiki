@@ -22,11 +22,11 @@ or
 
 | Name            | Type   | Description                              | Required |
 | --------------- | ------ | ---------------------------------------- | -------- |
-| `query`         | String | `coord:[lat]:[lng]` in GK4 coordinates   | Yes      |
+| `query`         | String | `coord:[right]:[up]` in GK4 coordinates  | Yes      |
 | `limit`         | Int    | Maximum number of results                | No       |
 | `assignedstops` | Bool   | Include stops assigned to coordinate if `true` | No       |
 
-`[lat]` and `[lng]` are placeholders for the actual coordinates in this example.
+`[right]` and `[up]` are placeholders for the actual coordinates in this example.
 
 ### Response
 
