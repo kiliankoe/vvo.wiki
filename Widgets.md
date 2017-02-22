@@ -44,7 +44,7 @@ Possible transport modes are listed [here](http://widgets.vvo-online.de/abfahrts
 curl -X "GET" "http://widgets.vvo-online.de/abfahrtsmonitor/Abfahrten.do?hst=postplatz&vz=0&ort=Dresden&lim=2&timestamp=1487172338"
 ```
 
-## Haltestelle
+# Haltestelle
 
 Find specific stops given a partial name or search query.
 
