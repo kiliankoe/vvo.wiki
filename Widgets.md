@@ -1,6 +1,6 @@
 Base URL: `http://widgets.vvo-online.de`
 
-## Abfahrten
+# Abfahrten
 
 Get a list of upcoming departures from a given stop with a few filter options.
 
