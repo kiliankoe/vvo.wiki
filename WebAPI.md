@@ -131,7 +131,7 @@ Currently accepted modes of transport are `Tram`, `CityBus`, `IntercityBus`, `Su
 ```
 
 ```
-curl -X "POST" "https://webapi.vvo-online.de/dm?format=json" \
+curl -X "POST" "https://webapi.vvo-online.de/dm" \
      -H "Content-Type: application/json;charset=UTF-8" \
      -d $'{
   "stopid": "33000028",
