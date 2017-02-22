@@ -1,4 +1,4 @@
-# widgets.vvo-online.de
+Base URL: `http://widgets.vvo-online.de`
 
 ## Abfahrten
 
