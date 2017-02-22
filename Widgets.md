@@ -9,13 +9,17 @@ Get a list of upcoming departures from a given stop with a few filter options.
 GET `http://widgets.vvo-online.de/abfahrtsmonitor/Abfahrten.do`
 
 Params:
- - `hst`: String = Name of the stop
- - `vz`: Int = Time offset
- - `ort`: String = City to further specify the stop
- - `vm`: String = Allowed transport modes, see below
- - `lim`: Int = Maximum number of results, 0 for all
- - `timestamp`: Int = Unix timestamp
- - `iso` n/a
+
+| Name        | Type    | Description                              | Required |
+| :---------- | ------- | ---------------------------------------- | :------- |
+| `hst`       | String  | Name of the stop                         | No       |
+| `vz`        | Int     | Time offset, e.g. `1` minute in the future | No       |
+| `ort`       | String  | City to further specify the stop         | No       |
+| `vm`        | String  | Comma-separated list of allowed transport modes, see below | No       |
+| `lim`       | Int     | Maximum number of results, `0` for all   | No       |
+| `timestamp` | Int     | Unix timestamp for when to search        | No       |
+| `iso`       | unknown | unknown                                  | No       |
+
 
 Possible transport modes are listed [here](http://widgets.vvo-online.de/abfahrtsmonitor/Verkehrsmittel.do). Currently included are `Rufbus`, `Fähre`, `Regionalbus`, `S-Bahn`, `Seil-/Schwebebahn`, `Stadtbus`, `Straßenbahn`, `Zug`.
 
@@ -49,8 +53,11 @@ Find specific stops given a partial name or search query.
 GET `http://widgets.vvo-online.de/abfahrtsmonitor/Haltestelle.do`
 
 Params:
- - `ort`: String = City
- - `hst`: String = Stop name
+
+| Name  | Type   | Description | Required |
+| ----- | ------ | ----------- | -------- |
+| `ort` | String | City name   | No       |
+| `hst` | String | Stop name   | No       |
 
 ### Response
 
