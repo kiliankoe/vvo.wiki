@@ -76,7 +76,7 @@ JSON body:
 | `time`             | String        | ISO8601 timestamp, e.g. `2017-02-22T15:40:26Z` | No       |
 | `isarrival`        | Bool          | Is the time specified above supposed to be interpreted as arrival or departure time? | No       |
 | `shorttermchanges` | Bool          | unknown in this context                  | No       |
-| `mot`              | Array<String> | Allowed modes of transport, see below    | No       |
+| `mot`              | Array[String] | Allowed modes of transport, see below    | No       |
 
 Currently accepted modes of transport are `Tram`, `CityBus`, `IntercityBus`, `SuburbanRailway`, `Train`, `Cableway`, `Ferry`, `HailedSharedTaxi`.
 
