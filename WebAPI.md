@@ -1,6 +1,6 @@
 Base URL: `https://webapi.vvo-online.de`
 
-##### All requests take a JSON body to be sent via a POST request. The parameters to be included in this are specified below.
+***All requests take a JSON body to be sent via a POST request. The parameters to be included in this are specified below.***
 
 # PointFinder
 
