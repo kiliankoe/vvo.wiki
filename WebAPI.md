@@ -78,8 +78,6 @@ JSON body:
 
 Currently accepted modes of transport are `Tram`, `CityBus`, `IntercityBus`, `SuburbanRailway`, `Train`, `Cableway`, `Ferry`, `HailedSharedTaxi`.
 
-
-
 ### Response
 
 ```js
@@ -133,7 +131,6 @@ Currently accepted modes of transport are `Tram`, `CityBus`, `IntercityBus`, `Su
 ```
 
 ```
-## DepartureMonitor
 curl -X "POST" "https://webapi.vvo-online.de/dm?format=json" \
      -H "Content-Type: application/json;charset=UTF-8" \
      -d $'{
