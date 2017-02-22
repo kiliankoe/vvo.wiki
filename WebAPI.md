@@ -56,6 +56,8 @@ curl -X "POST" "https://webapi.vvo-online.de/tr/pointfinder" \
 
 Be aware that the elements of the `Points` array can take different forms with different types. If doing a PointFinder request for a coordinate, the first element will look like the following for example `coord:4621020:504065:NAV4:Nöthnitzer Straße 46|c||Nöthnitzer Straße 46|5655935|4621020|0||`.
 
+Any info on the format of the strings contained within `Points` would be much appreciated.
+
 
 # Departure Monitor
 
