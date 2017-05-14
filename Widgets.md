@@ -16,7 +16,7 @@ Params:
 | `vz`        | Int     | Time offset, e.g. `1` minute in the future | No       |
 | `ort`       | String  | City to further specify the stop         | No       |
 | `vm`        | String  | Comma-separated list of allowed transport modes, see below | No       |
-| `lim`       | Int     | Maximum number of results, `0` for all   | No       |
+| `lim`       | Int     | Maximum number of results                | No       |
 | `timestamp` | Int     | Unix timestamp for when to search        | No       |
 | `iso`       | unknown | unknown                                  | No       |
 
