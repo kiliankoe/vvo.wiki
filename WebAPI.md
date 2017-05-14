@@ -152,9 +152,10 @@ curl -X "POST" "https://webapi.vvo-online.de/dm" \
 ```
 
 # TODO
-https://webapi.vvo-online.de/tr/trips
-https://webapi.vvo-online.de/map/pins
-https://webapi.vvo-online.de/rc
-https://webapi.vvo-online.de/stt/lines
-https://webapi.vvo-online.de/dm/trip
-(https://webapi.vvo-online.de/tr/handyticket)
+
+- https://webapi.vvo-online.de/tr/trips
+- https://webapi.vvo-online.de/map/pins
+- https://webapi.vvo-online.de/rc
+- https://webapi.vvo-online.de/stt/lines
+- https://webapi.vvo-online.de/dm/trip
+- (https://webapi.vvo-online.de/tr/handyticket)
